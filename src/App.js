@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Download, Plus, X, MessageCircle, Send } from 'lucide-react';
+import { X, MessageCircle, Send } from 'lucide-react';
 
 export default function ParamountTracker() {
   const [activeTab, setActiveTab] = useState('attendance');
